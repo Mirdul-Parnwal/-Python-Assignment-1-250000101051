@@ -12,8 +12,3 @@ assignment_number = 1
 
 print("Course:", course_title)
 print("Assignment:", assignment_number)
-
-# Sample Input: None
-# Sample Output:
-# Course: Python Programming
-# Assignment: 1
